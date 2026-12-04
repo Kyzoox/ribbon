@@ -1,0 +1,11 @@
+{
+  "name": "muzernai",
+  "owner": { "name": "MuzernAI", "url": "https://www.skool.com/muzernai" },
+  "plugins": [
+    {
+      "name": "ribbon",
+      "source": "./",
+      "description": "A slim band above the prompt: usage left, reset times, and whether the prompt cache is warm or cold with what the next message costs."
+    }
+  ]
+}
